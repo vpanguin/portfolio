@@ -3,8 +3,293 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portfolio</title>
+  <title>Vivian Pang | developer & designer</title>
+  <meta name="description" content="Portfolio of Vivian Pang, a developer and designer studying Computer Science and Linguistics at UT Austin.">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Play the envelope once per visit. Add ?replay to the address to always see it.
+    (function () {
+      var replay = /[?&]replay\b/.test(location.search), seen = false
+      try { seen = sessionStorage.getItem('envelope-opened') === '1' } catch (e) {}
+      var calm = matchMedia('(prefers-reduced-motion: reduce)').matches
+      // a link straight to a section (.../#projects) skips the envelope
+      if (!calm && (replay || (!seen && !location.hash))) document.documentElement.classList.add('intro-on')
+    })()
+  </script>
 </head>
 <body>
+
+  <!-- ===== THE PAGE (Figma: "Portfolio - full page") ===== -->
+  <main class="page" id="page" tabindex="-1">
+
+  <header class="hero" id="home">
+
+    <!-- Circles: --x/--y/--size are the Figma numbers. data-float is the edge each one floats in from. -->
+    <div class="circles" aria-hidden="true">
+      <img class="circle left top" data-float="top" style="--x:49; --y:-153; --size:263" src="img/circle-pink-gingham.webp" alt="">
+      <img class="circle left top" data-float="top" style="--x:247; --y:81; --size:210" src="img/circle-purple-stripes.webp" alt="">
+      <img class="circle left top" data-float="top" style="--x:168; --y:324; --size:96" src="img/circle-watercolor-stars.webp" alt="">
+      <img class="circle left top" data-float="top" style="--x:216; --y:367; --size:145" src="img/circle-blue-swirls.webp" alt="">
+      <img class="circle left top" data-float="top" style="--x:361; --y:228; --size:82" src="img/circle-suns.webp" alt="">
+      <img class="circle left top" data-float="top" style="--x:110; --y:143; --size:85" src="img/circle-green-retro.webp" alt="">
+      <img class="circle left top" data-float="top" style="--x:110; --y:478; --size:96" src="img/circle-yellow-plaid.webp" alt="">
+      <!-- the bottom group is measured from the right and bottom edges -->
+      <img class="circle right bottom" data-float="bottom" style="--x:184; --y:250; --size:82" src="img/circle-pink-spiral.webp" alt="">
+      <img class="circle right bottom" data-float="bottom" style="--x:-2; --y:162; --size:155" src="img/circle-purple-dots.webp" alt="">
+      <img class="circle right bottom" data-float="bottom" style="--x:266; --y:32; --size:146" src="img/circle-yellow-stripes.webp" alt="">
+      <img class="circle right bottom" data-float="bottom" style="--x:118; --y:143; --size:70" src="img/circle-blue-bubbles.webp" alt="">
+      <img class="circle right bottom" data-float="bottom" style="--x:98; --y:-87; --size:215" src="img/circle-green-plaid.webp" alt="">
+    </div>
+
+    <div class="hero-text">
+      <h1 class="name" data-move="name">Vivian Pang</h1>
+      <p class="role" data-move="role">developer &amp; designer</p>
+      <div class="info">
+        <hr class="rule" data-move="rule-1">
+        <p class="bio">I study Computer Science and Linguistics as a Turing Scholar at UT Austin. I value interdisciplinary applications, and create products to make tech more accessible.</p>
+        <hr class="rule" data-move="rule-2">
+        <a class="link" data-move="github" href="https://github.com/vpanguin">github.com/<b>vpanguin</b></a>
+        <a class="link" data-move="email" href="mailto:vivianpang820@gmail.com"><b>vivianpang820</b>@gmail.com</a>
+        <a class="link" data-move="linkedin" href="https://www.linkedin.com/in/vpanguin">linkedin.com/in/<b>vpanguin</b></a>
+      </div>
+    </div>
+
+    <div class="stamp" data-move="stamp">
+      <img class="stamp-edge" src="img/stamp-edge.svg" alt="">
+      <img class="stamp-photo" src="img/stamp.webp" alt="A brick and glass campus building with cyclists riding past">
+    </div>
+
+    <div class="photo" data-move="photo">
+      <img class="photo-img" src="img/photo.webp" alt="Vivian sitting on rocks by a creek, holding a bouquet">
+      <img class="photo-stitched" src="img/button-stitched.webp" alt="">
+      <img class="photo-star" src="img/button-star.webp" alt="">
+      <img class="photo-heart" src="img/button-heart.webp" alt="">
+    </div>
+  </header>
+
+  <section class="section" id="education">
+    <div class="circles" aria-hidden="true">
+      <img class="circle right top" style="--x:94; --y:94; --size:191" src="img/circle-pink-confetti.webp" alt="">
+      <img class="circle right top" style="--x:31; --y:222; --size:126" src="img/circle-blue-pinwheels.webp" alt="">
+      <img class="circle right top" style="--x:-72; --y:138; --size:103" src="img/circle-yellow-bubbles.webp" alt="">
+      <img class="circle right top wide-only" style="--x:137; --y:378; --size:76" src="img/circle-green-retro.webp" alt="">
+    </div>
+    <h2>Education</h2>
+    <article class="entry beside-circles">
+      <h3>University of Texas at Austin</h3>
+      <p class="subtitle">B.S. in Computer Science and B.A. in Linguistics</p>
+      <div class="details">
+        <p><b>Relevant coursework</b>: Data Structures and Algorithms, Computer Architecture, Discrete Mathematics, Vector Calculus, Linear Algebra</p>
+        <p><b>Organizations</b>: Turing Scholars Student Association, Texas Product Engineering Organization, Argentine Tango Club (Junior Officer)</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="section" id="experience">
+    <h2>Experience</h2>
+    <article class="entry" id="texas-capitol">
+      <h3>Texas Capitol</h3>
+      <p class="subtitle">Intern, Office of Mihaela Plesa, HD70 | Current</p>
+      <div class="details">
+        <p><b>AI tools</b>: No-code legislative briefing tool with real-time bill data, amendment suggestions, point of order risk analysis, and voting recommendations</p>
+        <p><b>Automation</b>: Bill scrubber that flags point of order violations, hearing-to-transcript web app, and scheduled daily news report</p>
+        <p><b>Built with</b>: Python, WhisperX, LegiScan API</p>
+      </div>
+    </article>
+    <article class="entry" id="tpeo">
+      <h3>Texas Product Engineering Organization</h3>
+      <p class="subtitle">Design Fellow | Current</p>
+      <div class="details">
+        <p><b>UX process</b>: User interviews, usability testing, wireframes, prototypes, and hi-fi mockups</p>
+        <p><b>Collaboration</b>: Presented designs to clients and iterated on feedback with engineers and product managers</p>
+        <p><b>Built with</b>: Figma, HTML, CSS</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="section" id="projects">
+    <h2>Projects</h2>
+
+    <!-- Featured projects. Add "flip" to put the image on the right.
+         Images sit on a pink tile. Use <a class="demo" href="..."> to make one clickable. -->
+    <article class="featured" id="chainmail-builder">
+      <a class="demo" href="https://github.com/vpanguin/chainmail-builder" target="_blank" rel="noopener"><img src="img/project-chainmail.webp" alt="Chainmail Builder app with rows of rings in eight colors (opens on GitHub)"></a>
+      <div>
+        <h3>Chainmail Builder</h3>
+        <p class="subtitle">JavaScript, React, HTML Canvas</p>
+        <p>Jewelry design tool with drawing, undo, zoom, and PNG export, scaling to 250,000 rings.</p>
+      </div>
+    </article>
+    <article class="featured flip" id="nebula">
+      <a class="demo" href="https://canva.link/whelpnnna6jd2lx" target="_blank" rel="noopener"><img src="img/project-nebula.webp" alt="Nebula slide deck: Exploring Surveillance and Cosmicality (opens in Canva)"></a>
+      <div>
+        <h3>Nebula</h3>
+        <p class="subtitle">Figma | Design-a-thon 2026</p>
+        <p>Social app concept with peer-written profiles, designed with a team of four. Won the Excellence in Usability Award.</p>
+      </div>
+    </article>
+
+    <!-- ===== SMALLER PROJECTS (hidden for now) =====
+         A two-column grid of small, text-only projects under the featured ones.
+
+         To show it:
+           1. Delete the "START HIDDEN" line and the "END HIDDEN" line below.
+           2. Replace the words in [brackets] with your project's details.
+           3. Each <article> ... </article> is one project. Copy one to add another,
+              and delete the ones you don't need. -->
+
+    <!-- START HIDDEN
+    <div class="compact-grid" id="more-projects">
+      <article class="compact">
+        <h3>[project name]</h3>
+        <p class="subtitle">[tools]</p>
+        <p>[one or two lines about it]</p>
+      </article>
+      <article class="compact">
+        <h3>[project name]</h3>
+        <p class="subtitle">[tools]</p>
+        <p>[one or two lines about it]</p>
+      </article>
+      <article class="compact">
+        <h3>[project name]</h3>
+        <p class="subtitle">[tools]</p>
+        <p>[one or two lines about it]</p>
+      </article>
+      <article class="compact">
+        <h3>[project name]</h3>
+        <p class="subtitle">[tools]</p>
+        <p>[one or two lines about it]</p>
+      </article>
+    </div>
+    END HIDDEN -->
+  </section>
+
+  <section class="section" id="awards">
+    <h2>Awards</h2>
+    <article class="award">
+      <h3>UT Panopticon Product Design Competition</h3>
+      <p class="subtitle">Excellence in Usability Award | 2026</p>
+    </article>
+    <article class="award">
+      <h3>North American Computational Linguistics Invitational Competition</h3>
+      <p class="subtitle">Invitee (top 10%) | 2026</p>
+    </article>
+    <article class="award">
+      <h3>National Merit Scholarship Program</h3>
+      <p class="subtitle">National Merit Finalist | 2026</p>
+    </article>
+    <article class="award">
+      <h3>American Statistical Association</h3>
+      <p class="subtitle">Award for Statistical Excellence | 2024</p>
+    </article>
+  </section>
+
+  <section class="section" id="misc">
+    <h2>Miscellaneous</h2>
+    <article class="award">
+      <h3><a class="page-link" href="jewelry.html">Jewelry</a></h3>
+      <p class="subtitle">coming soon!</p>
+    </article>
+    <article class="award">
+      <h3><a class="page-link" href="knitting.html">Knitting</a></h3>
+      <p class="subtitle">coming soon!</p>
+    </article>
+    <article class="award">
+      <h3><a class="page-link" href="yoga.html">Yoga</a></h3>
+      <p class="subtitle">coming soon!</p>
+    </article>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact</h2>
+    <hr class="rule">
+    <a class="link" href="mailto:vivianpang820@gmail.com"><b>vivianpang820</b>@gmail.com</a>
+    <a class="link" href="https://www.linkedin.com/in/vpanguin">linkedin.com/in/<b>vpanguin</b></a>
+    <a class="link" href="https://github.com/vpanguin">github.com/<b>vpanguin</b></a>
+    <a class="link" href="https://www.instagram.com/vpanguin/">instagram.com/<b>vpanguin</b></a>
+  </section>
+  </main>
+
+  <nav class="sidebar" id="sidebar" aria-label="Contents">
+    <button class="sidebar-toggle" id="sidebar-toggle" aria-expanded="false" aria-controls="sidebar-list" aria-label="Open contents">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="toc" id="sidebar-list">
+      <p class="toc-label">Contents</p>
+      <div class="toc-scroll">
+        <h2><a href="#education">Education</a></h2>
+        <a class="toc-link" href="#education"><span>UT Austin</span><small>cs &amp; linguistics</small></a>
+        <h2><a href="#experience">Experience</a></h2>
+        <a class="toc-link" href="#texas-capitol"><span>intern</span><small>@ office of mihaela plesa</small></a>
+        <a class="toc-link" href="#tpeo"><span>design fellow</span><small>@ tpeo</small></a>
+        <h2><a href="#projects">Projects</a></h2>
+        <h2><a href="#awards">Awards</a></h2>
+        <h2><a href="#misc">Miscellaneous</a></h2>
+        <h2><a href="#contact">Contact</a></h2>
+        <a class="toc-email" href="mailto:vivianpang820@gmail.com">vivianpang820@gmail.com</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== THE ENVELOPE INTRO (Desktop - 1). js/main.js deletes this once it has played. ===== -->
+  <div class="intro" id="intro">
+    <div class="scene" id="scene">
+      <svg class="envelope" viewBox="0 0 660 736" aria-hidden="true">
+        <path fill="#7db9e6" d="M0 258C90 160 200 40 290 8 316.67-2.67 343.33-2.67 370 8 460 40 570 160 660 258V728Q660 736 652 736H8Q0 736 0 728Z"/>
+        <path stroke="#67a5d6" stroke-width="1.5" d="M0 258H660"/>
+        <use href="#envelope-front"/>
+      </svg>
+
+      <div class="piece" id="piece-paper" style="--cx:728.6; --cy:568.6; --w:461; --h:696">
+        <div class="art i-paper">
+          <p class="i-name" data-from="name">Vivian Pang</p>
+          <p class="i-label" data-ghost>Portfolio</p>
+          <p class="i-role" data-from="role">developer &amp; designer</p>
+          <hr class="i-rule" data-from="rule-1" style="top:270px">
+          <p class="i-bio" data-ghost>I study Computer Science and Linguistics as a Turing Scholar at UT Austin. I value interdisciplinary applications, and create products to make tech more accessible.</p>
+          <hr class="i-rule" data-from="rule-2" style="top:429px">
+          <p class="i-link" data-from="github" style="top:444px">github.com/<b>vpanguin</b></p>
+          <p class="i-link" data-from="email" style="top:481px"><b>vivianpang820</b>@gmail.com</p>
+          <p class="i-link" data-from="linkedin" style="top:518px">linkedin.com/in/<b>vpanguin</b></p>
+        </div>
+      </div>
+
+      <div class="piece" id="piece-coral" style="--cx:1042.8; --cy:489.4; --w:199; --h:610">
+        <div class="art i-coral"><!-- the contents list is copied in from the sidebar --></div>
+      </div>
+
+      <div class="piece" id="piece-flower" style="--cx:328.6; --cy:410.2; --w:120; --h:114">
+        <img class="art" data-ghost src="img/flower-green.webp" alt="">
+      </div>
+
+      <div class="piece" id="piece-stamp" style="--cx:415; --cy:682; --w:176; --h:176">
+        <div class="art i-stamp" data-from="stamp">
+          <img class="stamp-edge" src="img/stamp-edge.svg" alt=""><img class="stamp-photo" src="img/stamp.webp" alt="">
+        </div>
+      </div>
+
+      <div class="piece" id="piece-photo" style="--cx:433.8; --cy:500.2; --w:176; --h:176">
+        <div class="art i-photo" data-from="photo">
+          <img class="photo-img" src="img/photo.webp" alt=""><img class="photo-stitched" src="img/button-stitched.webp" alt=""><img class="photo-star" src="img/button-star.webp" alt=""><img class="photo-heart" src="img/button-heart.webp" alt="">
+        </div>
+      </div>
+
+      <div class="piece" id="piece-lilac" style="--cx:1160.8; --cy:572.2; --w:88; --h:87">
+        <img class="art" data-ghost src="img/flower-lilac.webp" alt="">
+      </div>
+
+      <svg class="envelope" id="envelope-cover" viewBox="0 0 660 736" aria-hidden="true">
+        <g id="envelope-front">
+          <path fill="#9cd0f5" d="M0 258C60 262 100 270 140 298 210 345 265 410 330 474 395 410 450 345 520 298 560 270 600 262 660 258V728Q660 736 652 736H8Q0 736 0 728Z"/>
+          <path fill="#b8e0fb" stroke="#7db9e6" d="M4 734C110 600 200 462 330 462 460 462 550 600 656 734Z"/>
+        </g>
+      </svg>
+    </div>
+    <button class="open-envelope" id="open-envelope" aria-label="Open the envelope"></button>
+  </div>
+
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/CustomEase.min.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
